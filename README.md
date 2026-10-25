@@ -1,5 +1,26 @@
-# CatalystMotion
-Motion for GT
+# Catalyst Motion
+
+Catalyst Motion helps GT/Bloc developers animate changes to their interfaces
+with timelines and property tracks instead of hand-wiring every frame.
+The working Smalltalk implementation currently lives in Catalyst Foundation;
+this repository reserves the standalone component's home and has no source
+package of its own yet.
+
+## Available through Foundation
+
+- Timelines, tracks, interpolation, and frame coordination.
+- Opacity, translation, rotation, scale, extent, and geometry properties.
+- Layout transactions and transform presentation support.
+- Motion examples and tests in the `BVC-Motion-*` packages.
+
+## Installation
+
+Install Catalyst through [BVC](https://github.com/BenjaVisionPro/bvc#install)
+and use [Catalyst Foundation](https://github.com/BenjaVisionPro/CatalystFoundation),
+whose Pharo UI group includes the Motion baseline. Cloning this repository
+alone does not install Motion.
+
+Standalone packaging and migration into this repository remain future work.
 
 ## License
 
